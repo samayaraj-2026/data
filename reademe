@@ -1,0 +1,2242 @@
+{
+  "upcomingEvents": {
+    "all": [
+      {
+        "id": "up-music-01",
+        "title": "Coldplay: Music of the Spheres Tour",
+        "category": "music",
+        "date": "2026-08-15",
+        "time": "19:00",
+        "location": {
+          "venue": "Jawaharlal Nehru Stadium",
+          "address": "Pandav Nagar, Velachery",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2219
+        },
+        "about": "Coldplay returns to India with their spectacular Music of the Spheres world tour, featuring dazzling stage visuals, pyrotechnics and all-time favorite anthems performed live.",
+        "image": "https://images.example.com/events/coldplay-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 4499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 5999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-02",
+        "title": "Arijit Singh Live in Concert",
+        "category": "music",
+        "date": "2026-08-22",
+        "time": "18:30",
+        "location": {
+          "venue": "DY Patil Stadium",
+          "address": "Sector 7, Nerul",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 19.0435,
+          "longitude": 73.0298
+        },
+        "about": "An evening of soulful melodies as Arijit Singh performs his greatest hits live, backed by a full orchestra and a mesmerizing light show.",
+        "image": "https://images.example.com/events/arijit-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-03",
+        "title": "AR Rahman Symphony Night",
+        "category": "music",
+        "date": "2026-09-05",
+        "time": "19:30",
+        "location": {
+          "venue": "Palace Grounds",
+          "address": "Bellary Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 13.0067,
+          "longitude": 77.5847
+        },
+        "about": "Oscar-winning composer AR Rahman brings a symphonic journey through his iconic film scores, blending Indian classical with contemporary orchestration.",
+        "image": "https://images.example.com/events/arr-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-04",
+        "title": "Indie Music Night",
+        "category": "music",
+        "date": "2026-07-19",
+        "time": "20:00",
+        "location": {
+          "venue": "Codissia Trade Fair Complex",
+          "address": "Avinashi Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0396,
+          "longitude": 77.0296
+        },
+        "about": "A curated lineup of India's rising indie artists performing original tracks in an intimate open-air setting.",
+        "image": "https://images.example.com/events/indie-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-05",
+        "title": "EDM Beats Festival",
+        "category": "music",
+        "date": "2026-09-20",
+        "time": "17:00",
+        "location": {
+          "venue": "Vagator Beach Grounds",
+          "address": "Vagator",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5992,
+          "longitude": 73.7405
+        },
+        "about": "International and homegrown DJs take over the beach for a night of electronic dance music, laser shows and beachside partying.",
+        "image": "https://images.example.com/events/edm-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-01",
+        "title": "Sunburn Festival",
+        "category": "festival",
+        "date": "2026-12-28",
+        "time": "16:00",
+        "location": {
+          "venue": "Vagator Festival Arena",
+          "address": "Anjuna-Vagator Road",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5937,
+          "longitude": 73.7434
+        },
+        "about": "Asia's largest electronic dance music festival returns with three days of world-class DJs, art installations and camping experiences.",
+        "image": "https://images.example.com/events/sunburn-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-02",
+        "title": "NH7 Weekender",
+        "category": "festival",
+        "date": "2026-11-14",
+        "time": "15:00",
+        "location": {
+          "venue": "Mahalaxmi Lawns",
+          "address": "Bund Garden Road",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "latitude": 18.5362,
+          "longitude": 73.8792
+        },
+        "about": "India's happiest music festival featuring genre-spanning acts across multiple stages, food stalls and art installations.",
+        "image": "https://images.example.com/events/nh7-pune.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2399,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-03",
+        "title": "Diwali Mela",
+        "category": "festival",
+        "date": "2026-11-08",
+        "time": "17:00",
+        "location": {
+          "venue": "Jawaharlal Nehru Stadium Grounds",
+          "address": "Lodhi Road",
+          "city": "Delhi",
+          "state": "Delhi",
+          "latitude": 28.5822,
+          "longitude": 77.2334
+        },
+        "about": "A festive celebration of lights with cultural performances, fireworks, food stalls and handicraft markets for the whole family.",
+        "image": "https://images.example.com/events/diwali-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 699,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-04",
+        "title": "Coimbatore Cultural Festival",
+        "category": "festival",
+        "date": "2026-08-02",
+        "time": "18:00",
+        "location": {
+          "venue": "VOC Park Grounds",
+          "address": "Race Course Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0018,
+          "longitude": 76.9629
+        },
+        "about": "A celebration of Tamil Nadu's arts and heritage with classical dance, folk music, craft exhibitions and local cuisine.",
+        "image": "https://images.example.com/events/culture-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-05",
+        "title": "Kochi Muziris Biennale Opening",
+        "category": "festival",
+        "date": "2026-12-12",
+        "time": "16:30",
+        "location": {
+          "venue": "Aspinwall House",
+          "address": "Fort Kochi",
+          "city": "Kochi",
+          "state": "Kerala",
+          "latitude": 9.9658,
+          "longitude": 76.2422
+        },
+        "about": "South Asia's largest contemporary art exhibition opens with installations, performances and works from artists across the globe.",
+        "image": "https://images.example.com/events/biennale-kochi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-01",
+        "title": "IPL Cricket Match: Super Kings vs Titans",
+        "category": "sports",
+        "date": "2026-08-09",
+        "time": "19:30",
+        "location": {
+          "venue": "MA Chidambaram Stadium",
+          "address": "Wallajah Road, Chepauk",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2792
+        },
+        "about": "Catch the high-octane clash between two IPL giants live at the iconic Chepauk stadium with roaring crowds and cricketing drama.",
+        "image": "https://images.example.com/events/ipl-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 899,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-02",
+        "title": "Bangalore City Marathon",
+        "category": "sports",
+        "date": "2026-10-04",
+        "time": "05:30",
+        "location": {
+          "venue": "Kanteerava Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "Join thousands of runners for a scenic marathon through Bangalore's streets, with categories for full, half and fun runs.",
+        "image": "https://images.example.com/events/marathon-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-03",
+        "title": "Kabaddi League Finals",
+        "category": "sports",
+        "date": "2026-07-26",
+        "time": "19:00",
+        "location": {
+          "venue": "Nehru Stadium",
+          "address": "Sathy Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0245,
+          "longitude": 76.9605
+        },
+        "about": "The season finale of the regional Kabaddi League brings top teams together for a thrilling championship showdown.",
+        "image": "https://images.example.com/events/kabaddi-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 249,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 549,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-04",
+        "title": "Mumbai Open Tennis Championship",
+        "category": "sports",
+        "date": "2026-09-12",
+        "time": "16:00",
+        "location": {
+          "venue": "Cricket Club of India",
+          "address": "Dinshaw Vachha Road",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 18.9354,
+          "longitude": 72.8258
+        },
+        "about": "Watch top-ranked national and international players compete in this prestigious hard-court tennis tournament.",
+        "image": "https://images.example.com/events/tennis-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1199,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-05",
+        "title": "Kolkata Football League Match",
+        "category": "sports",
+        "date": "2026-08-30",
+        "time": "18:00",
+        "location": {
+          "venue": "Salt Lake Stadium",
+          "address": "Bidhannagar",
+          "city": "Kolkata",
+          "state": "West Bengal",
+          "latitude": 22.5646,
+          "longitude": 88.4095
+        },
+        "about": "Experience the electric atmosphere of Kolkata's football rivalry as two top clubs battle it out on the pitch.",
+        "image": "https://images.example.com/events/football-kolkata.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 349,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 549,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 749,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "music": [
+      {
+        "id": "up-music-01",
+        "title": "Coldplay: Music of the Spheres Tour",
+        "category": "music",
+        "date": "2026-08-15",
+        "time": "19:00",
+        "location": {
+          "venue": "Jawaharlal Nehru Stadium",
+          "address": "Pandav Nagar, Velachery",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2219
+        },
+        "about": "Coldplay returns to India with their spectacular Music of the Spheres world tour, featuring dazzling stage visuals, pyrotechnics and all-time favorite anthems performed live.",
+        "image": "https://images.example.com/events/coldplay-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 4499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 5999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-02",
+        "title": "Arijit Singh Live in Concert",
+        "category": "music",
+        "date": "2026-08-22",
+        "time": "18:30",
+        "location": {
+          "venue": "DY Patil Stadium",
+          "address": "Sector 7, Nerul",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 19.0435,
+          "longitude": 73.0298
+        },
+        "about": "An evening of soulful melodies as Arijit Singh performs his greatest hits live, backed by a full orchestra and a mesmerizing light show.",
+        "image": "https://images.example.com/events/arijit-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-03",
+        "title": "AR Rahman Symphony Night",
+        "category": "music",
+        "date": "2026-09-05",
+        "time": "19:30",
+        "location": {
+          "venue": "Palace Grounds",
+          "address": "Bellary Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 13.0067,
+          "longitude": 77.5847
+        },
+        "about": "Oscar-winning composer AR Rahman brings a symphonic journey through his iconic film scores, blending Indian classical with contemporary orchestration.",
+        "image": "https://images.example.com/events/arr-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-04",
+        "title": "Indie Music Night",
+        "category": "music",
+        "date": "2026-07-19",
+        "time": "20:00",
+        "location": {
+          "venue": "Codissia Trade Fair Complex",
+          "address": "Avinashi Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0396,
+          "longitude": 77.0296
+        },
+        "about": "A curated lineup of India's rising indie artists performing original tracks in an intimate open-air setting.",
+        "image": "https://images.example.com/events/indie-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-music-05",
+        "title": "EDM Beats Festival",
+        "category": "music",
+        "date": "2026-09-20",
+        "time": "17:00",
+        "location": {
+          "venue": "Vagator Beach Grounds",
+          "address": "Vagator",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5992,
+          "longitude": 73.7405
+        },
+        "about": "International and homegrown DJs take over the beach for a night of electronic dance music, laser shows and beachside partying.",
+        "image": "https://images.example.com/events/edm-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "festival": [
+      {
+        "id": "up-festival-01",
+        "title": "Sunburn Festival",
+        "category": "festival",
+        "date": "2026-12-28",
+        "time": "16:00",
+        "location": {
+          "venue": "Vagator Festival Arena",
+          "address": "Anjuna-Vagator Road",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5937,
+          "longitude": 73.7434
+        },
+        "about": "Asia's largest electronic dance music festival returns with three days of world-class DJs, art installations and camping experiences.",
+        "image": "https://images.example.com/events/sunburn-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-02",
+        "title": "NH7 Weekender",
+        "category": "festival",
+        "date": "2026-11-14",
+        "time": "15:00",
+        "location": {
+          "venue": "Mahalaxmi Lawns",
+          "address": "Bund Garden Road",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "latitude": 18.5362,
+          "longitude": 73.8792
+        },
+        "about": "India's happiest music festival featuring genre-spanning acts across multiple stages, food stalls and art installations.",
+        "image": "https://images.example.com/events/nh7-pune.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2399,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-03",
+        "title": "Diwali Mela",
+        "category": "festival",
+        "date": "2026-11-08",
+        "time": "17:00",
+        "location": {
+          "venue": "Jawaharlal Nehru Stadium Grounds",
+          "address": "Lodhi Road",
+          "city": "Delhi",
+          "state": "Delhi",
+          "latitude": 28.5822,
+          "longitude": 77.2334
+        },
+        "about": "A festive celebration of lights with cultural performances, fireworks, food stalls and handicraft markets for the whole family.",
+        "image": "https://images.example.com/events/diwali-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 699,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-04",
+        "title": "Coimbatore Cultural Festival",
+        "category": "festival",
+        "date": "2026-08-02",
+        "time": "18:00",
+        "location": {
+          "venue": "VOC Park Grounds",
+          "address": "Race Course Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0018,
+          "longitude": 76.9629
+        },
+        "about": "A celebration of Tamil Nadu's arts and heritage with classical dance, folk music, craft exhibitions and local cuisine.",
+        "image": "https://images.example.com/events/culture-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-festival-05",
+        "title": "Kochi Muziris Biennale Opening",
+        "category": "festival",
+        "date": "2026-12-12",
+        "time": "16:30",
+        "location": {
+          "venue": "Aspinwall House",
+          "address": "Fort Kochi",
+          "city": "Kochi",
+          "state": "Kerala",
+          "latitude": 9.9658,
+          "longitude": 76.2422
+        },
+        "about": "South Asia's largest contemporary art exhibition opens with installations, performances and works from artists across the globe.",
+        "image": "https://images.example.com/events/biennale-kochi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "sports": [
+      {
+        "id": "up-sports-01",
+        "title": "IPL Cricket Match: Super Kings vs Titans",
+        "category": "sports",
+        "date": "2026-08-09",
+        "time": "19:30",
+        "location": {
+          "venue": "MA Chidambaram Stadium",
+          "address": "Wallajah Road, Chepauk",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2792
+        },
+        "about": "Catch the high-octane clash between two IPL giants live at the iconic Chepauk stadium with roaring crowds and cricketing drama.",
+        "image": "https://images.example.com/events/ipl-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 899,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-02",
+        "title": "Bangalore City Marathon",
+        "category": "sports",
+        "date": "2026-10-04",
+        "time": "05:30",
+        "location": {
+          "venue": "Kanteerava Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "Join thousands of runners for a scenic marathon through Bangalore's streets, with categories for full, half and fun runs.",
+        "image": "https://images.example.com/events/marathon-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-03",
+        "title": "Kabaddi League Finals",
+        "category": "sports",
+        "date": "2026-07-26",
+        "time": "19:00",
+        "location": {
+          "venue": "Nehru Stadium",
+          "address": "Sathy Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0245,
+          "longitude": 76.9605
+        },
+        "about": "The season finale of the regional Kabaddi League brings top teams together for a thrilling championship showdown.",
+        "image": "https://images.example.com/events/kabaddi-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 249,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 549,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-04",
+        "title": "Mumbai Open Tennis Championship",
+        "category": "sports",
+        "date": "2026-09-12",
+        "time": "16:00",
+        "location": {
+          "venue": "Cricket Club of India",
+          "address": "Dinshaw Vachha Road",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 18.9354,
+          "longitude": 72.8258
+        },
+        "about": "Watch top-ranked national and international players compete in this prestigious hard-court tennis tournament.",
+        "image": "https://images.example.com/events/tennis-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1199,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "up-sports-05",
+        "title": "Kolkata Football League Match",
+        "category": "sports",
+        "date": "2026-08-30",
+        "time": "18:00",
+        "location": {
+          "venue": "Salt Lake Stadium",
+          "address": "Bidhannagar",
+          "city": "Kolkata",
+          "state": "West Bengal",
+          "latitude": 22.5646,
+          "longitude": 88.4095
+        },
+        "about": "Experience the electric atmosphere of Kolkata's football rivalry as two top clubs battle it out on the pitch.",
+        "image": "https://images.example.com/events/football-kolkata.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 349,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 549,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 749,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ]
+  },
+  "popularEvents": {
+    "all": [
+      {
+        "id": "pop-music-01",
+        "title": "Ed Sheeran: Mathematics Tour",
+        "category": "music",
+        "date": "2026-10-10",
+        "time": "19:00",
+        "location": {
+          "venue": "DY Patil Stadium",
+          "address": "Sector 7, Nerul",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 19.0435,
+          "longitude": 73.0298
+        },
+        "about": "Global superstar Ed Sheeran brings his loop-pedal-powered solo show to India, performing chart-topping hits from across his career.",
+        "image": "https://images.example.com/events/edsheeran-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "sold out"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-02",
+        "title": "Coldplay Encore Show",
+        "category": "music",
+        "date": "2026-08-17",
+        "time": "19:00",
+        "location": {
+          "venue": "Sree Kanteerava Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "By overwhelming demand, Coldplay adds an encore show in Bangalore featuring their full stage production and fan-favorite setlist.",
+        "image": "https://images.example.com/events/coldplay-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "sold out"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 4499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 5999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-03",
+        "title": "Sunidhi Chauhan Live",
+        "category": "music",
+        "date": "2026-09-27",
+        "time": "18:30",
+        "location": {
+          "venue": "Gachibowli Indoor Stadium",
+          "address": "Gachibowli",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "latitude": 17.4432,
+          "longitude": 78.3487
+        },
+        "about": "Bollywood's powerhouse vocalist Sunidhi Chauhan performs a high-energy set of chart-topping film songs and originals.",
+        "image": "https://images.example.com/events/sunidhi-hyderabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-04",
+        "title": "Rock Carnival",
+        "category": "music",
+        "date": "2026-10-18",
+        "time": "17:00",
+        "location": {
+          "venue": "Thyagaraj Sports Complex",
+          "address": "INA Colony",
+          "city": "Delhi",
+          "state": "Delhi",
+          "latitude": 28.5729,
+          "longitude": 77.2085
+        },
+        "about": "India's biggest rock bands come together for a night of headbanging anthems, guitar solos and mosh-pit energy.",
+        "image": "https://images.example.com/events/rock-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1399,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-05",
+        "title": "Jazz Under the Stars",
+        "category": "music",
+        "date": "2026-07-25",
+        "time": "20:00",
+        "location": {
+          "venue": "Brookefields Mall Amphitheatre",
+          "address": "Sathy Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0244,
+          "longitude": 76.9612
+        },
+        "about": "A laid-back evening of smooth jazz and blues performed by acclaimed musicians under the open night sky.",
+        "image": "https://images.example.com/events/jazz-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-01",
+        "title": "Holi Festival Bash",
+        "category": "festival",
+        "date": "2027-03-03",
+        "time": "10:00",
+        "location": {
+          "venue": "Jawahar Circle Grounds",
+          "address": "Malviya Nagar",
+          "city": "Jaipur",
+          "state": "Rajasthan",
+          "latitude": 26.8505,
+          "longitude": 75.8079
+        },
+        "about": "A vibrant celebration of colors with live DJs, organic gulal, water cannons and traditional Rajasthani festivities.",
+        "image": "https://images.example.com/events/holi-jaipur.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 699,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-02",
+        "title": "Onam Sadya Celebrations",
+        "category": "festival",
+        "date": "2026-09-14",
+        "time": "11:00",
+        "location": {
+          "venue": "Marine Drive Grounds",
+          "address": "Marine Drive",
+          "city": "Kochi",
+          "state": "Kerala",
+          "latitude": 9.9691,
+          "longitude": 76.2793
+        },
+        "about": "Celebrate Kerala's harvest festival with a grand traditional feast, boat races, Pulikali performances and floral decorations.",
+        "image": "https://images.example.com/events/onam-kochi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 449,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-03",
+        "title": "Navratri Nights",
+        "category": "festival",
+        "date": "2026-10-15",
+        "time": "19:00",
+        "location": {
+          "venue": "GMDC Ground",
+          "address": "University Road",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "latitude": 23.0395,
+          "longitude": 72.5488
+        },
+        "about": "Nine nights of dandiya and garba, live folk orchestras and dazzling traditional costumes in Gujarat's biggest festival celebration.",
+        "image": "https://images.example.com/events/navratri-ahmedabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 599,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 899,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1199,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-04",
+        "title": "Pongal Fest",
+        "category": "festival",
+        "date": "2027-01-15",
+        "time": "09:00",
+        "location": {
+          "venue": "TNAU Grounds",
+          "address": "Lawley Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0217,
+          "longitude": 76.9358
+        },
+        "about": "A joyous harvest festival with Jallikattu displays, folk dance, traditional cooking competitions and cattle decoration contests.",
+        "image": "https://images.example.com/events/pongal-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 149,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 249,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-05",
+        "title": "New Year Countdown Festival",
+        "category": "festival",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "location": {
+          "venue": "Candolim Beach Arena",
+          "address": "Candolim",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5185,
+          "longitude": 73.7631
+        },
+        "about": "Ring in the new year with fireworks, live performances by top artists and beachside celebrations that last till dawn.",
+        "image": "https://images.example.com/events/nye-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-01",
+        "title": "World Cup Cricket Screening Night",
+        "category": "sports",
+        "date": "2026-11-01",
+        "time": "18:00",
+        "location": {
+          "venue": "MA Chidambaram Stadium Fan Park",
+          "address": "Wallajah Road, Chepauk",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2792
+        },
+        "about": "Watch the World Cup final on a giant stadium screen with live commentary, food trucks and a roaring crowd of fans.",
+        "image": "https://images.example.com/events/worldcup-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-02",
+        "title": "Formula Racing Day",
+        "category": "sports",
+        "date": "2026-11-22",
+        "time": "14:00",
+        "location": {
+          "venue": "Buddh International Circuit",
+          "address": "Greater Noida",
+          "city": "Delhi NCR",
+          "state": "Uttar Pradesh",
+          "latitude": 28.3487,
+          "longitude": 77.533
+        },
+        "about": "Feel the adrenaline as top racers compete on India's premier motorsport circuit in a day of high-speed thrills.",
+        "image": "https://images.example.com/events/formula-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-03",
+        "title": "Badminton Championship",
+        "category": "sports",
+        "date": "2026-10-25",
+        "time": "16:00",
+        "location": {
+          "venue": "Gachibowli Indoor Stadium",
+          "address": "Gachibowli",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "latitude": 17.4432,
+          "longitude": 78.3487
+        },
+        "about": "National badminton stars compete in fast-paced singles and doubles matches at this premier indoor championship.",
+        "image": "https://images.example.com/events/badminton-hyderabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 449,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 649,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 899,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-04",
+        "title": "Basketball Slam Fest",
+        "category": "sports",
+        "date": "2026-09-06",
+        "time": "17:30",
+        "location": {
+          "venue": "Sree Kanteerava Indoor Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "A high-flying showcase of dunk contests, three-point shootouts and exhibition matches from India's top basketball talent.",
+        "image": "https://images.example.com/events/basketball-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 549,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 749,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-05",
+        "title": "Cycling Marathon",
+        "category": "sports",
+        "date": "2026-08-16",
+        "time": "05:30",
+        "location": {
+          "venue": "Race Course Grounds",
+          "address": "Race Course Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0018,
+          "longitude": 76.9629
+        },
+        "about": "Cyclists of all levels take on scenic routes through the city in this community cycling marathon with multiple distance categories.",
+        "image": "https://images.example.com/events/cycling-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "music": [
+      {
+        "id": "pop-music-01",
+        "title": "Ed Sheeran: Mathematics Tour",
+        "category": "music",
+        "date": "2026-10-10",
+        "time": "19:00",
+        "location": {
+          "venue": "DY Patil Stadium",
+          "address": "Sector 7, Nerul",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "latitude": 19.0435,
+          "longitude": 73.0298
+        },
+        "about": "Global superstar Ed Sheeran brings his loop-pedal-powered solo show to India, performing chart-topping hits from across his career.",
+        "image": "https://images.example.com/events/edsheeran-mumbai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2999,
+            "currency": "INR",
+            "availability": "sold out"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 4999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-02",
+        "title": "Coldplay Encore Show",
+        "category": "music",
+        "date": "2026-08-17",
+        "time": "19:00",
+        "location": {
+          "venue": "Sree Kanteerava Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "By overwhelming demand, Coldplay adds an encore show in Bangalore featuring their full stage production and fan-favorite setlist.",
+        "image": "https://images.example.com/events/coldplay-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 3499,
+            "currency": "INR",
+            "availability": "sold out"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 4499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 5999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-03",
+        "title": "Sunidhi Chauhan Live",
+        "category": "music",
+        "date": "2026-09-27",
+        "time": "18:30",
+        "location": {
+          "venue": "Gachibowli Indoor Stadium",
+          "address": "Gachibowli",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "latitude": 17.4432,
+          "longitude": 78.3487
+        },
+        "about": "Bollywood's powerhouse vocalist Sunidhi Chauhan performs a high-energy set of chart-topping film songs and originals.",
+        "image": "https://images.example.com/events/sunidhi-hyderabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 2599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-04",
+        "title": "Rock Carnival",
+        "category": "music",
+        "date": "2026-10-18",
+        "time": "17:00",
+        "location": {
+          "venue": "Thyagaraj Sports Complex",
+          "address": "INA Colony",
+          "city": "Delhi",
+          "state": "Delhi",
+          "latitude": 28.5729,
+          "longitude": 77.2085
+        },
+        "about": "India's biggest rock bands come together for a night of headbanging anthems, guitar solos and mosh-pit energy.",
+        "image": "https://images.example.com/events/rock-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 1399,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-music-05",
+        "title": "Jazz Under the Stars",
+        "category": "music",
+        "date": "2026-07-25",
+        "time": "20:00",
+        "location": {
+          "venue": "Brookefields Mall Amphitheatre",
+          "address": "Sathy Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0244,
+          "longitude": 76.9612
+        },
+        "about": "A laid-back evening of smooth jazz and blues performed by acclaimed musicians under the open night sky.",
+        "image": "https://images.example.com/events/jazz-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 799,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "festival": [
+      {
+        "id": "pop-festival-01",
+        "title": "Holi Festival Bash",
+        "category": "festival",
+        "date": "2027-03-03",
+        "time": "10:00",
+        "location": {
+          "venue": "Jawahar Circle Grounds",
+          "address": "Malviya Nagar",
+          "city": "Jaipur",
+          "state": "Rajasthan",
+          "latitude": 26.8505,
+          "longitude": 75.8079
+        },
+        "about": "A vibrant celebration of colors with live DJs, organic gulal, water cannons and traditional Rajasthani festivities.",
+        "image": "https://images.example.com/events/holi-jaipur.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 699,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 999,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1299,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-02",
+        "title": "Onam Sadya Celebrations",
+        "category": "festival",
+        "date": "2026-09-14",
+        "time": "11:00",
+        "location": {
+          "venue": "Marine Drive Grounds",
+          "address": "Marine Drive",
+          "city": "Kochi",
+          "state": "Kerala",
+          "latitude": 9.9691,
+          "longitude": 76.2793
+        },
+        "about": "Celebrate Kerala's harvest festival with a grand traditional feast, boat races, Pulikali performances and floral decorations.",
+        "image": "https://images.example.com/events/onam-kochi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 449,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-03",
+        "title": "Navratri Nights",
+        "category": "festival",
+        "date": "2026-10-15",
+        "time": "19:00",
+        "location": {
+          "venue": "GMDC Ground",
+          "address": "University Road",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "latitude": 23.0395,
+          "longitude": 72.5488
+        },
+        "about": "Nine nights of dandiya and garba, live folk orchestras and dazzling traditional costumes in Gujarat's biggest festival celebration.",
+        "image": "https://images.example.com/events/navratri-ahmedabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 599,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 899,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 1199,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-04",
+        "title": "Pongal Fest",
+        "category": "festival",
+        "date": "2027-01-15",
+        "time": "09:00",
+        "location": {
+          "venue": "TNAU Grounds",
+          "address": "Lawley Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0217,
+          "longitude": 76.9358
+        },
+        "about": "A joyous harvest festival with Jallikattu displays, folk dance, traditional cooking competitions and cattle decoration contests.",
+        "image": "https://images.example.com/events/pongal-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 149,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 249,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-festival-05",
+        "title": "New Year Countdown Festival",
+        "category": "festival",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "location": {
+          "venue": "Candolim Beach Arena",
+          "address": "Candolim",
+          "city": "Goa",
+          "state": "Goa",
+          "latitude": 15.5185,
+          "longitude": 73.7631
+        },
+        "about": "Ring in the new year with fireworks, live performances by top artists and beachside celebrations that last till dawn.",
+        "image": "https://images.example.com/events/nye-goa.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 2499,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 3299,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3999,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ],
+    "sports": [
+      {
+        "id": "pop-sports-01",
+        "title": "World Cup Cricket Screening Night",
+        "category": "sports",
+        "date": "2026-11-01",
+        "time": "18:00",
+        "location": {
+          "venue": "MA Chidambaram Stadium Fan Park",
+          "address": "Wallajah Road, Chepauk",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "latitude": 13.0632,
+          "longitude": 80.2792
+        },
+        "about": "Watch the World Cup final on a giant stadium screen with live commentary, food trucks and a roaring crowd of fans.",
+        "image": "https://images.example.com/events/worldcup-chennai.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 499,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-02",
+        "title": "Formula Racing Day",
+        "category": "sports",
+        "date": "2026-11-22",
+        "time": "14:00",
+        "location": {
+          "venue": "Buddh International Circuit",
+          "address": "Greater Noida",
+          "city": "Delhi NCR",
+          "state": "Uttar Pradesh",
+          "latitude": 28.3487,
+          "longitude": 77.533
+        },
+        "about": "Feel the adrenaline as top racers compete on India's premier motorsport circuit in a day of high-speed thrills.",
+        "image": "https://images.example.com/events/formula-delhi.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 1999,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 2799,
+            "currency": "INR",
+            "availability": "limited"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 3599,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-03",
+        "title": "Badminton Championship",
+        "category": "sports",
+        "date": "2026-10-25",
+        "time": "16:00",
+        "location": {
+          "venue": "Gachibowli Indoor Stadium",
+          "address": "Gachibowli",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "latitude": 17.4432,
+          "longitude": 78.3487
+        },
+        "about": "National badminton stars compete in fast-paced singles and doubles matches at this premier indoor championship.",
+        "image": "https://images.example.com/events/badminton-hyderabad.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 449,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 649,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 899,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-04",
+        "title": "Basketball Slam Fest",
+        "category": "sports",
+        "date": "2026-09-06",
+        "time": "17:30",
+        "location": {
+          "venue": "Sree Kanteerava Indoor Stadium",
+          "address": "Kasturba Road",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "latitude": 12.9762,
+          "longitude": 77.5993
+        },
+        "about": "A high-flying showcase of dunk contests, three-point shootouts and exhibition matches from India's top basketball talent.",
+        "image": "https://images.example.com/events/basketball-bangalore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 349,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 549,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 749,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      },
+      {
+        "id": "pop-sports-05",
+        "title": "Cycling Marathon",
+        "category": "sports",
+        "date": "2026-08-16",
+        "time": "05:30",
+        "location": {
+          "venue": "Race Course Grounds",
+          "address": "Race Course Road",
+          "city": "Coimbatore",
+          "state": "Tamil Nadu",
+          "latitude": 11.0018,
+          "longitude": 76.9629
+        },
+        "about": "Cyclists of all levels take on scenic routes through the city in this community cycling marathon with multiple distance categories.",
+        "image": "https://images.example.com/events/cycling-coimbatore.jpg",
+        "tickets": {
+          "presale1": {
+            "name": "Presale I",
+            "price": 199,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "presale2": {
+            "name": "Presale II",
+            "price": 299,
+            "currency": "INR",
+            "availability": "open"
+          },
+          "normal": {
+            "name": "Normal Ticket",
+            "price": 399,
+            "currency": "INR",
+            "availability": "open"
+          }
+        }
+      }
+    ]
+  }
+}
